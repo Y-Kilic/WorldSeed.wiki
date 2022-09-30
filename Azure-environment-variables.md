@@ -1,0 +1,2 @@
+- ASPNETCORE_ENVIRONMENT = development
+- DOTNET_ENVIRONMENT = development
